@@ -1,26 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+}
+.font-inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
 .navbar {
     display: flex;
     align-items: center;
-    gap:406px;
-    width: 1600px;
+    gap:300px;
+    width:100%;
+    max-width: 1600px;
     height: 92px;
     padding: 16px 120px;
     box-sizing: border-box;
+}
+header{
+    background-color: #FFFFFF;
 }
 .image{
     width:139px;
     height: 60px;
 
 }
+
 .little{
-    display:flex;
+       display:flex;
        gap:32px;
        width:365px;
        height:24px;
        list-style: none;
-
 }
 .little a{
-     text-decoration: none;
+        text-decoration: none;
+       line-height: 152%;
+       font-size: 16px;
+       color:#000000;
 }
+
+.btn{
+    
+    width:164px;
+    height:44px;
+    border-radius: 4px;
+    padding:12px 16px;
+    background-color: #3b9360;
+    font-size:16px;
+    line-height:100%;
+    color:#FFFFFF;
+    
+}
+
+
+
+
 
