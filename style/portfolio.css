@@ -1,0 +1,26 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    gap:406px;
+    width: 1600px;
+    height: 92px;
+    padding: 16px 120px;
+    box-sizing: border-box;
+}
+.image{
+    width:139px;
+    height: 60px;
+
+}
+.little{
+    display:flex;
+       gap:32px;
+       width:365px;
+       height:24px;
+       list-style: none;
+
+}
+.little a{
+     text-decoration: none;
+}
+
