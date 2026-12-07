@@ -49,6 +49,7 @@ header{
     font-size:16px;
     line-height:100%;
     color:#FFFFFF;
+
     
 }
 #Header{
@@ -79,43 +80,36 @@ header{
     line-height: 100%;
 }
 .bold{
-    font-size: 72px;
+    padding-top: 16px;
+    font-size: 48px;
     line-height: 84px;
     font-style: bold;
     color:#FFFFFF;
 }
+.bold .color{
+     color:#469165;
+}
 .para{
+    padding-top: 16px;
     font-size: 18px;
     line-height: 24px;
     color: #FFFFFF;
 }
 .button-container{
-    padding:32px;
+    padding-top:32px;
     gap:16px;
    
+   
 }
-.btn-green{
-    width:251px;
-    height:52px;
-    border-radius: 4px;
+.button-container .btnn{
+border-radius: 4px;
     padding:12px 16px;
     background-color: #469165;
     font-size: 16px ;
     line-height: 100%;
     color: #FFFFFF;
+}
 
-}
-.btn-white{
-    width:198px;
-    height:52px;
-    border-radius: 4px;
-    border: 1px solid #FFFFFF;
-     padding:12px 16px;
-     gap:10px;
-     color: #FFFFFF;
-   font-size: 16px;
-   background-color: #469165;
-}
 #flex .box img{
   background-color: #F95555;
   border-radius: 40%;
@@ -213,6 +207,55 @@ header{
      height:20px;
      padding-bottom: 16px;
 }
+#ready .division{
+    text-align: center;
+    width:1360px;
+    height:384px;
+    margin:2px 120px 120px 120px;
+    background-color: #F7F6F2;
+}
+.division .divide{
+    width:1280px;
+    height:112px;
+    gap:16px;
+    margin:80px 40px  24px 40px;
+}
+.divide h2{
+    font-size: 40px;
+    line-height: 100%;
+    color: #001931;
+}
+.divide p{
+    padding-top: 16px;
+    font-size: 16px;
+    line-height: 24px;
+    color: #627382;
+
+}
+.division .again-button{
+    padding-top:24px;
+    width:1280px;
+    height:88px;
+    gap:16px;
+
+}
+.again-button .ag-btn{
+    border-radius: 4px;
+    padding:12px 16px;
+    background-color: #3b9360;
+    font-size:16px;
+    line-height:100%;
+    color:#FFFFFF;
+    width:195px;
+    height:52px;
+}
+.again-button p{
+    padding-top: 16px;
+    font-size: 16px;
+    line-height: 20px;
+    color:#627382;
+}
+
 
 
 
