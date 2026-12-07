@@ -114,10 +114,53 @@ header{
      gap:10px;
      color: #FFFFFF;
    font-size: 16px;
-   background: rgba(10, 25, 45, 0.65);
-backdrop-filter: blur(10px);
--webkit-backdrop-filter: blur(10px);
+   background-color: #469165;
 }
+#flex .box img{
+  background-color: #F95555;
+  border-radius: 40%;
+   width:60px;
+    height:60px;
+     margin:69.5px 131px 16px 131px;
+
+}
+
+#flex .flex-container{
+    width:1360px;
+    height:152px;
+   margin:0px 120px ;
+   text-align:center;
+   padding-top:50px;
+}
+.flex-container p{
+    padding-top: 16px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+.box{
+    display: flex;
+    gap:24px;
+    width:1360px;
+    height:300px;
+    padding:44px 120px 48px 120px;
+    
+}
+.box .box1,.box2,.box3,.box4{
+    width:322px;
+    border-radius: 8px;
+    
+    background-color: #FFFFFF;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    text-align: center;
+
+}
+.box .box1 p,.box2 p,.box3 p,.box4 p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+
 
 
 
