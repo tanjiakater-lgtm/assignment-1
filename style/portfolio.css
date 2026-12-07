@@ -161,6 +161,58 @@ header{
     color: #627382;
 }
 
+#light .light-container{
+    display: flex;
+    gap:60px;
+    padding:120px;
+}
+.light-container .light-image{
+    width:600px;
+    height:600px;
+    border-radius: 12px;
+}
+.light-container .container{
+    padding-top: 102px;
+    padding-bottom: 102px;
+    padding-right: 0px;
+
+}
+.container .sol{
+    width:700px;
+    height:20px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #469165;
+}
+.container .head{
+     padding-top:16px;
+     width:700px;
+     height:116px;
+     font-size: 48px;
+     line-height: 100%;
+     color:#001931;
+}
+.container .break {
+    padding-top:16px;
+     font-size: 16px;
+    line-height: 20px;
+    color:#627382;
+    width:700px;
+     height:60px;
+}
+.container .list{
+    padding-top: 40px;
+    width:700px;
+     height:128px;
+      gap:16px;
+     
+}
+.list .list-container{
+     display: flex;
+     gap:6px;
+     height:20px;
+     padding-bottom: 16px;
+}
 
 
 
